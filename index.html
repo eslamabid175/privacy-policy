@@ -56,7 +56,7 @@
   <body>
     <main class="container">
       <h1>Privacy Policy for Qurubat: Azkar, Quran &amp; Prayer</h1>
-      <p class="meta"><strong>Developer:</strong> Eslam Aped<br /><strong>Last Updated:</strong> December 2, 2026<br /><a href="#ar" lang="ar">النسخة العربية</a></p>
+      <p class="meta"><strong>Developer:</strong> Eslam Aped<br /><strong>Last Updated:</strong> December 30, 2026<br /><a href="#ar" lang="ar">النسخة العربية</a></p>
       <hr />
       <h2>App and Developer</h2>
       <ul>
@@ -65,7 +65,7 @@
         <li><strong>Google Play package name:</strong> <code>com.nooralhuda.noor</code></li>
         <li><strong>Contact:</strong> <a href="mailto:eslamabid175@gmail.com">eslamabid175@gmail.com</a></li>
       </ul>
-      <p>This Privacy Policy applies to the Qurubat app (“the app”) published on Google Play by Eslam Aped (“we”). It explains what data the app accesses, collects, uses and shares.</p>
+      <p>This Privacy Policy applies to the Qurubat app (“the app”) published on Google Play by Eslam Aped (“we”), and to its iPhone and iPad version. It explains what data the app accesses, collects, uses and shares.</p>
       <h2>Data the App Accesses, Collects and Uses</h2>
       <h3>1. Location</h3>
       <p>With your permission, the app uses your device location (precise or approximate) to calculate prayer times and the Qibla direction and to show your city name. The last location is saved on your device. It is not sent to our servers, sold, or used for advertising. To turn coordinates into a city name, the app uses your device’s own geocoding service (for example, Google’s on Android).</p>
@@ -79,13 +79,30 @@
       <p>The app uses Firebase Cloud Messaging, which creates an identifier for your app installation in order to deliver notifications. You can turn off news and contest notifications in the app.</p>
       <h3>6. Messages you send us</h3>
       <p>If you use “Contact us”, we receive your message, the contact details you choose to add, the message type, the app version, operating system, language, time, and a random identifier. We use them only to answer you and solve the problem.</p>
-      <h3>7. Optional contest account</h3>
-      <p>The app works without an account. If contests are available and you choose to sign in (with Google or email), we process your name, email address, profile photo (if your Google account has one), chosen category, answers and scores to run the contest. Other participants can see your display name and score. Passwords are handled by Firebase Authentication; we cannot see them.</p>
-      <p>In group games over a local network, the nickname you choose and your score are shown to the other players in the room.</p>
+      <h3>7. Optional account</h3>
+      <p>The app works without an account. If you choose to sign in (with Google, Apple or email), Firebase Authentication gives us your name, email address, profile photo (if your Google account has one) and an account identifier. With Apple you can hide your email address, and we then receive only the relay address Apple creates. Passwords are handled by Firebase Authentication; we cannot see them. We use the account for the features below that you choose to use:</p>
+      <ul>
+        <li><strong>Contests</strong>, when available: your chosen category, answers and scores. Other participants can see your display name and score.</li>
+        <li><strong>Group wird:</strong> the name you choose and your progress in the group’s reading. The other members of the group can see them.</li>
+        <li><strong>Online friends’ room:</strong> see the next section.</li>
+      </ul>
+      <h3>8. Friends’ room (quiz game)</h3>
+      <p><strong>Over your local network,</strong> the name and picture you choose and your score are shown to the other players in the room, and are not sent to our servers.</p>
+      <p><strong>Online,</strong> in the versions that offer it, you can play as a guest or with your account. Our game server then keeps:</p>
+      <ul>
+        <li>a player number, and for a guest a key saved on your phone (the server keeps only a scrambled form of it);</li>
+        <li>the name you choose and the ready-made picture you pick;</li>
+        <li>your progress: rounds played, wins, right answers and points;</li>
+        <li>when you accepted the room rules, when you last used the online rooms, and how many rooms and rounds you used that day;</li>
+        <li>if you are signed in, your account identifier. The game server does not store your email address, account name or account photo.</li>
+      </ul>
+      <p>The other players in a room see your chosen name, picture, player number and score. There is no chat. Your answers are kept only while the room is open. To limit misuse, the server also counts how many guests are created from one network each day; it does not store the IP address, only a number computed from it, and deletes the count after about three days.</p>
       <h2>Service Providers and Sharing</h2>
       <p>We do not sell your data, and the app contains no advertising. Data is processed only by the providers needed to run the app:</p>
       <ul>
-        <li><strong>Google Firebase</strong> (notifications, app configuration, support messages, contest accounts): <a href="https://firebase.google.com/support/privacy">privacy information</a>.</li>
+        <li><strong>Google Firebase</strong> (notifications, app configuration, support messages, accounts, contests and group wird): <a href="https://firebase.google.com/support/privacy">privacy information</a>.</li>
+        <li><strong>Cloudflare</strong> (the online friends’ room server; like any host it processes your IP address to deliver the connection): <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>.</li>
+        <li><strong>Google and Apple</strong>, if you choose to sign in with them, under their own privacy policies.</li>
         <li><strong>Sentry</strong> (crash and performance reports): <a href="https://sentry.io/privacy/">privacy policy</a>.</li>
         <li><strong>Content hosts</strong> such as mp3quran.net, everyayah.com, archive.org and GitHub, from which the app streams or downloads recitations and other content. Like any website, they receive your IP address and basic request information.</li>
       </ul>
@@ -93,12 +110,14 @@
       <h2>Security</h2>
       <p>Data is sent to our service providers over encrypted connections (HTTPS/TLS).</p>
       <h2 id="data-deletion">Data Retention and Deletion</h2>
-      <p>Data on your device stays until you clear the app’s data or uninstall the app. We keep support messages and contest account data only as long as needed for the purposes above.</p>
-      <p>To have your contest account, its data, or your support messages deleted, write to <a href="mailto:eslamabid175@gmail.com">eslamabid175@gmail.com</a> from the email address you used, or describe the message you sent. We will delete the data unless the law requires us to keep it.</p>
+      <p>Data on your device stays until you clear the app’s data or uninstall the app. We keep support messages and account data only as long as needed for the purposes above. A player who has not used the online rooms for 12 months is deleted from the game server automatically.</p>
+      <p><strong>In the app,</strong> in the versions that offer it: open Settings → My account and choose “Delete account”. This deletes the account and its profile, takes you out of your groups and deletes your online room data. A guest can delete their online room data from the same place. A scrambled count of that day’s use, without your name, may remain for about three days.</p>
+      <p><strong>By email,</strong> for any version: to have your account, its data, or your support messages deleted, write to <a href="mailto:eslamabid175@gmail.com">eslamabid175@gmail.com</a> from the email address you used, or describe the message you sent. We will delete the data unless the law requires us to keep it. If you play as a guest, include your player number.</p>
+      <p>More details: <a href="https://eslamabid175.github.io/privacy-policy/data-deletion/">data deletion page</a>.</p>
       <h2>Your Choices</h2>
       <ul>
         <li>Turn location, microphone or notification permission off at any time in your device settings.</li>
-        <li>Use the app without signing in.</li>
+        <li>Use the app without signing in, and play in the friends’ room as a guest or over your local network only.</li>
         <li>Clear the app’s data or uninstall it.</li>
         <li>Ask us for a copy, correction or deletion of your data.</li>
       </ul>
@@ -111,7 +130,7 @@
       <hr />
       <section class="rtl" lang="ar" id="ar">
       <h1>سياسة الخصوصية لتطبيق قربات: أذكار، قرآن، أوقات صلاة</h1>
-      <p class="meta"><strong>المطوّر:</strong> <bdi>Eslam Aped</bdi><br /><strong>آخر تحديث:</strong> 2 ديسمبر 2026</p>
+      <p class="meta"><strong>المطوّر:</strong> <bdi>Eslam Aped</bdi><br /><strong>آخر تحديث:</strong> 30 ديسمبر 2026</p>
       <hr />
       <h2>التطبيق والمطوّر</h2>
       <ul>
@@ -120,7 +139,7 @@
         <li><strong>معرّف التطبيق على Google Play:</strong> <code dir="ltr">com.nooralhuda.noor</code></li>
         <li><strong>التواصل:</strong> <a href="mailto:eslamabid175@gmail.com">eslamabid175@gmail.com</a></li>
       </ul>
-      <p>تنطبق هذه السياسة على تطبيق قربات («التطبيق») الذي ينشره <bdi>Eslam Aped</bdi> («نحن») على Google Play، وتوضح البيانات التي يصل إليها التطبيق أو يجمعها أو يستخدمها أو يشاركها.</p>
+      <p>تنطبق هذه السياسة على تطبيق قربات («التطبيق») الذي ينشره <bdi>Eslam Aped</bdi> («نحن») على Google Play، وعلى نسخته لأجهزة iPhone وiPad، وتوضح البيانات التي يصل إليها التطبيق أو يجمعها أو يستخدمها أو يشاركها.</p>
       <h2>البيانات التي يصل إليها التطبيق أو يجمعها ويستخدمها</h2>
       <h3>1. الموقع الجغرافي</h3>
       <p>بعد إذنك، يستخدم التطبيق موقع جهازك (الدقيق أو التقريبي) لحساب مواقيت الصلاة واتجاه القبلة وعرض اسم مدينتك. يُحفظ آخر موقع على جهازك، ولا يُرسل إلى خوادمنا ولا يُباع ولا يُستخدم للإعلانات. ولمعرفة اسم المدينة يستخدم التطبيق خدمة العناوين في جهازك نفسه (مثل خدمة Google على أندرويد).</p>
@@ -134,13 +153,30 @@
       <p>يستخدم التطبيق خدمة Firebase Cloud Messaging التي تنشئ معرّفًا لنسخة التطبيق على جهازك لتوصيل الإشعارات. ويمكنك إيقاف إشعارات الأخبار والمسابقات من داخل التطبيق.</p>
       <h3>6. الرسائل التي ترسلها إلينا</h3>
       <p>عند استخدام «تواصل معنا» تصلنا رسالتك، وبيانات التواصل التي تختار إضافتها، ونوع الرسالة، وإصدار التطبيق، ونظام التشغيل، واللغة، والوقت، ومعرّف عشوائي. ونستخدمها فقط للرد عليك وحل المشكلة.</p>
-      <h3>7. حساب المسابقات (اختياري)</h3>
-      <p>يعمل التطبيق دون حساب. وإذا كانت المسابقات متاحة واخترت تسجيل الدخول (بحساب Google أو البريد الإلكتروني)، فإننا نعالج اسمك وبريدك الإلكتروني وصورة حسابك (إن وُجدت في حساب Google) والفئة التي تختارها وإجاباتك ونتائجك لإدارة المسابقة. ويمكن للمشاركين الآخرين رؤية اسمك المعروض ونتيجتك. أما كلمات المرور فتتولاها خدمة Firebase Authentication ولا يمكننا رؤيتها.</p>
-      <p>وفي الألعاب الجماعية عبر الشبكة المحلية، يظهر الاسم المستعار الذي تختاره ونتيجتك للاعبين الآخرين في الغرفة.</p>
+      <h3>7. الحساب (اختياري)</h3>
+      <p>يعمل التطبيق دون حساب. وإذا اخترت تسجيل الدخول (بحساب Google أو Apple أو البريد الإلكتروني)، تصلنا من خدمة Firebase Authentication بيانات اسمك وبريدك الإلكتروني وصورة حسابك (إن وُجدت في حساب Google) ومعرّف الحساب. ومع Apple يمكنك إخفاء بريدك، فلا يصلنا إلا العنوان البديل الذي تنشئه Apple. أما كلمات المرور فتتولاها خدمة Firebase Authentication ولا يمكننا رؤيتها. ونستخدم الحساب لما تختار استخدامه من الميزات التالية:</p>
+      <ul>
+        <li><strong>المسابقات</strong> إن كانت متاحة: الفئة التي تختارها وإجاباتك ونتائجك. ويمكن للمشاركين الآخرين رؤية اسمك المعروض ونتيجتك.</li>
+        <li><strong>الورد الجماعي:</strong> الاسم الذي تختاره وتقدمك في ورد المجموعة، ويراهما أعضاء المجموعة الآخرون.</li>
+        <li><strong>غرفة الأصدقاء أونلاين:</strong> انظر البند التالي.</li>
+      </ul>
+      <h3>8. غرفة الأصدقاء (مسابقة أسئلة)</h3>
+      <p><strong>على الشبكة المحلية:</strong> يظهر الاسم والصورة اللذان تختارهما ونتيجتك للاعبين الآخرين في الغرفة، ولا تُرسل إلى خوادمنا.</p>
+      <p><strong>أونلاين</strong>، في الإصدارات التي توفرها، يمكنك اللعب ضيفًا أو بحسابك. وعندها يحفظ خادم اللعبة:</p>
+      <ul>
+        <li>رقم اللاعب، وللضيف مفتاحًا محفوظًا على هاتفه (ولا يحفظ الخادم منه إلا صورة مشفّرة لا تكشفه)؛</li>
+        <li>الاسم الذي تختاره والصورة الجاهزة التي تنتقيها؛</li>
+        <li>تقدمك: عدد الجولات ومرات الفوز والإجابات الصحيحة والنقاط؛</li>
+        <li>وقت موافقتك على قواعد الغرف، وآخر مرة استخدمت فيها الغرف أونلاين، وعدد الغرف والجولات التي استخدمتها في اليوم؛</li>
+        <li>معرّف حسابك إن سجّلت الدخول. ولا يحفظ خادم اللعبة بريدك ولا اسم حسابك ولا صورته.</li>
+      </ul>
+      <p>يرى اللاعبون الآخرون في الغرفة اسمك المختار وصورتك ورقمك ونتيجتك. ولا توجد محادثة بين اللاعبين. وتبقى إجاباتك ما دامت الغرفة مفتوحة فقط. وللحد من إساءة الاستخدام يعدّ الخادم الضيوف الجدد من كل شبكة في اليوم، ولا يحفظ عنوان IP نفسه بل رقمًا محسوبًا منه، ويحذف هذا العدد بعد نحو ثلاثة أيام.</p>
       <h2>مقدمو الخدمات والمشاركة</h2>
       <p>لا نبيع بياناتك، ولا يحتوي التطبيق على إعلانات. ولا يعالج البيانات إلا مقدمو الخدمات اللازمون لتشغيل التطبيق:</p>
       <ul>
-        <li><strong>Google Firebase</strong> (الإشعارات وإعدادات التطبيق ورسائل الدعم وحسابات المسابقات): <a href="https://firebase.google.com/support/privacy">معلومات الخصوصية</a>.</li>
+        <li><strong>Google Firebase</strong> (الإشعارات وإعدادات التطبيق ورسائل الدعم والحسابات والمسابقات والورد الجماعي): <a href="https://firebase.google.com/support/privacy">معلومات الخصوصية</a>.</li>
+        <li><strong>Cloudflare</strong> (خادم غرفة الأصدقاء أونلاين، وككل مستضيف يعالج عنوان IP الخاص بك لإيصال الاتصال): <a href="https://www.cloudflare.com/privacypolicy/">سياسة الخصوصية</a>.</li>
+        <li><strong>Google وApple</strong> إذا اخترت تسجيل الدخول بهما، وفق سياستيهما.</li>
         <li><strong>Sentry</strong> (تقارير الأعطال والأداء): <a href="https://sentry.io/privacy/">سياسة الخصوصية</a>.</li>
         <li><strong>مواقع استضافة المحتوى</strong> مثل mp3quran.net وeveryayah.com وarchive.org وGitHub، ومنها يشغّل التطبيق التلاوات والمحتوى أو ينزّلها. وكأي موقع إلكتروني، يصلها عنوان IP الخاص بك ومعلومات الطلب الأساسية.</li>
       </ul>
@@ -148,12 +184,14 @@
       <h2>الأمان</h2>
       <p>تُرسل البيانات إلى مقدمي الخدمات عبر اتصالات مشفّرة (HTTPS/TLS).</p>
       <h2 id="data-deletion-ar">الاحتفاظ بالبيانات وحذفها</h2>
-      <p>تبقى البيانات المحفوظة على جهازك حتى تمسح بيانات التطبيق أو تحذفه. ونحتفظ برسائل الدعم وبيانات حساب المسابقات للمدة اللازمة للأغراض المذكورة أعلاه فقط.</p>
-      <p>لحذف حساب المسابقات وبياناته أو رسائل الدعم، راسلنا على <a href="mailto:eslamabid175@gmail.com">eslamabid175@gmail.com</a> من البريد الذي استخدمته، أو اذكر الرسالة التي أرسلتها. وسنحذف البيانات ما لم يُلزمنا القانون بالاحتفاظ بها.</p>
+      <p>تبقى البيانات المحفوظة على جهازك حتى تمسح بيانات التطبيق أو تحذفه. ونحتفظ برسائل الدعم وبيانات الحساب للمدة اللازمة للأغراض المذكورة أعلاه فقط. ويُحذف تلقائيًا من خادم اللعبة كل لاعب لم يستخدم الغرف أونلاين مدة 12 شهرًا.</p>
+      <p><strong>من التطبيق</strong>، في الإصدارات التي توفر ذلك: افتح الإعدادات ← حسابي، ثم اختر «حذف الحساب». يُحذف الحساب وملفه، وتخرج من مجموعاتك، وتُحذف بياناتك في الغرف أونلاين. ويمكن للضيف حذف بياناته في الغرف من المكان نفسه. وقد يبقى نحو ثلاثة أيام عدد مرات الاستخدام في ذلك اليوم مرتبطًا برقم محسوب، دون اسمك.</p>
+      <p><strong>بالبريد</strong>، لأي إصدار: لحذف حسابك وبياناته أو رسائل الدعم، راسلنا على <a href="mailto:eslamabid175@gmail.com">eslamabid175@gmail.com</a> من البريد الذي استخدمته، أو اذكر الرسالة التي أرسلتها. وسنحذف البيانات ما لم يُلزمنا القانون بالاحتفاظ بها. وإن كنت تلعب ضيفًا فاذكر رقمك.</p>
+      <p>للتفاصيل: <a href="https://eslamabid175.github.io/privacy-policy/data-deletion/">صفحة حذف البيانات</a>.</p>
       <h2>خياراتك</h2>
       <ul>
         <li>إيقاف إذن الموقع أو الميكروفون أو الإشعارات في أي وقت من إعدادات جهازك.</li>
-        <li>استخدام التطبيق دون تسجيل الدخول.</li>
+        <li>استخدام التطبيق دون تسجيل الدخول، واللعب في غرفة الأصدقاء ضيفًا أو على شبكتك المحلية فقط.</li>
         <li>مسح بيانات التطبيق أو حذفه.</li>
         <li>طلب نسخة من بياناتك أو تصحيحها أو حذفها.</li>
       </ul>
